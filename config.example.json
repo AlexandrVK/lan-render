@@ -1,0 +1,8 @@
+{
+  "token": "CHANGE_ME_TO_A_STRONG_SECRET",
+  "discovery_port": 45871,
+  "http_port": 45872,
+  "max_jobs": 0,
+  "cache_gb": 10.0,
+  "allow_python": true
+}

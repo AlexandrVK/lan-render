@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lan-render"
+version = "0.2.0"
+description = "Zero-dependency hybrid LAN + local distributed FFmpeg & Python render worker/client pool"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+authors = [{ name = "AlexandrVK" }]
+keywords = ["ffmpeg", "render", "distributed", "lan", "parallel", "video", "worker", "work-stealing"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Multimedia :: Video",
+    "Topic :: System :: Distributed Computing",
+]
+
+[project.optional-dependencies]
+python-render = ["numpy", "pillow"]
+
+[project.scripts]
+lan-render-worker = "lan_render.worker:main"
+lan-render-client = "lan_render.client:main"
+
+[project.urls]
+Homepage = "https://github.com/AlexandrVK/lan-render"
+Repository = "https://github.com/AlexandrVK/lan-render"
+Issues = "https://github.com/AlexandrVK/lan-render/issues"
+
+[tool.setuptools]
+packages = ["lan_render"]
+package-dir = { "lan_render" = "." }
+py-modules = []
